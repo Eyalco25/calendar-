@@ -465,6 +465,7 @@ export default function WeeklyCalendar() {
 
   return (
     <div style={{fontFamily:"'Rubik','Heebo',sans-serif",direction:"rtl",background:D.bg,minHeight:"100vh",padding:"18px 14px",boxSizing:"border-box",backgroundImage:theme==="dark"?"radial-gradient(ellipse 80% 50% at 50% -10%,rgba(124,58,237,.18) 0%,transparent 70%)":"radial-gradient(ellipse 80% 50% at 50% -10%,rgba(124,58,237,.08) 0%,transparent 70%)",transition:"background .3s"}}>
+      <div style={{maxWidth:1100,margin:"0 auto"}}>
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap');
         *{box-sizing:border-box}
@@ -677,6 +678,7 @@ export default function WeeklyCalendar() {
           </div>
         </div>
       )}
+      </div>
     </div>
   );
 }
